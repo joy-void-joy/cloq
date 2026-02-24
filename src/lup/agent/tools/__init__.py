@@ -1,0 +1,40 @@
+"""Tools package - MCP tools and domain-specific utilities.
+
+This package contains:
+- example.py: Template MCP tools to customize for your domain
+- (add your domain-specific tools here)
+
+Utilities are re-exported from lup.lib for convenience:
+- metrics: Tool call tracking with @tracked decorator
+- retry: Retry decorator for API calls with exponential backoff
+- responses: MCP response formatting utilities
+"""
+
+from lup.lib import (
+    MetricsCollector,
+    ToolMetrics,
+    get_metrics_summary,
+    log_metrics_summary,
+    mcp_error,
+    mcp_response,
+    mcp_success,
+    reset_metrics,
+    tracked,
+    with_retry,
+)
+
+__all__ = [
+    # Metrics
+    "MetricsCollector",
+    "ToolMetrics",
+    "get_metrics_summary",
+    "log_metrics_summary",
+    "reset_metrics",
+    "tracked",
+    # Responses
+    "mcp_error",
+    "mcp_response",
+    "mcp_success",
+    # Retry
+    "with_retry",
+]
